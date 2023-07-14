@@ -1,0 +1,1 @@
+[Jalan Bagus Jalur Alternatif Angker Melalui Hutan Menuju Kampung Kanekes Wisata Suku Baduy Wiwitan](https://youtu.be/jEPwUPctwnQ)
